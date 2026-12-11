@@ -53,6 +53,11 @@ Oktopus, o con `/reto-pagina-codex`, donde **Codex** (el agente de ChatGPT)
 te genera las imágenes y Claude arma la página Persuasiva. Para ese camino
 necesitas Codex instalado y tu cuenta de ChatGPT.
 
+En `/reto-2-creativos` pasa igual con los anuncios: las 5 imágenes de
+Oktopus, o `/reto-anuncios-estaticos`, donde primero se estudia a la
+competencia y se define el mensaje, y después Codex genera una tanda de 10
+a 30 anuncios en formatos distintos.
+
 ¿Ya tienes tu producto elegido? Sáltate `/reto-buscar-producto` y arranca
 en `/reto-0-requisitos`.
 

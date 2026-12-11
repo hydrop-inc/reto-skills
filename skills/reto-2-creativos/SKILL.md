@@ -36,7 +36,18 @@ Creá (si no existe) la estructura y decísela al alumno:
 └── copies.md
 ```
 
-## 1. Las 5 imágenes de anuncio (Oktopus, estilo ads)
+## 1. Dos caminos para las imágenes de anuncio (preguntar antes de seguir)
+
+Preguntale al alumno: *"¿Tenés Codex instalado (el agente de ChatGPT)?"*
+
+- **Sí → camino recomendado:** pasá a `/reto-anuncios-estaticos`. Ahí se
+  estudia a la competencia, se define el mensaje y Codex genera una tanda
+  de 10 a 30 anuncios en formatos distintos, sin gastar las imágenes IA de
+  Oktopus. Al terminar, volvé acá para el banco de videos (punto 2) y los
+  copies (punto 3).
+- **No → seguí acá** con las 5 imágenes de Oktopus (punto 1b).
+
+## 1b. Las 5 imágenes de anuncio (Oktopus, estilo ads)
 
 Las imágenes de anuncio NO son las de la página: se generan con estilo
 publicitario (texto encima, badges). `okto_product_images_generate` con
