@@ -45,8 +45,20 @@ Abre Claude Code y escribe:
 El mentor te lleva de la mano. El orden es siempre:
 
 ```
-/reto-0-requisitos → /reto-1-producto → /reto-2-creativos → /reto-3-campana
+/reto-buscar-producto → /reto-0-requisitos → /reto-1-producto → /reto-2-creativos → /reto-3-campana
 ```
+
+En `/reto-1-producto` eliges cómo hacer tu página: con las imágenes de
+Oktopus, o con `/reto-pagina-codex`, donde **Codex** (el agente de ChatGPT)
+te genera las imágenes y Claude arma la página Persuasiva. Para ese camino
+necesitas Codex instalado y tu cuenta de ChatGPT.
+
+¿Ya tienes tu producto elegido? Sáltate `/reto-buscar-producto` y arranca
+en `/reto-0-requisitos`.
+
+**Para `/reto-buscar-producto` necesitas dos conexiones más** (la skill te
+guía para hacerlas): una cuenta gratis de **Apify** (apify.com) y tu cuenta
+de **Dropi** conectada con el MCP oficial ([dropi.co/mcp-claude](https://dropi.co/mcp-claude)).
 
 Y con tu campaña activa, **todos los días**: `/reto-4-optimizacion`
 

@@ -111,7 +111,18 @@ el precio calculado**. Después revisá el resultado:
   Limpiá nombre y descripción con `okto_product_update` — nombre corto y
   humano, descripción sin datos del proveedor.
 
-## 4. Generar el banco de imágenes de la página — las 16, no 6
+## 4. Dos caminos para la página (preguntar antes de seguir)
+
+Preguntale al alumno: *"¿Tenés Codex instalado (el agente de ChatGPT)?"*
+
+- **Sí, o lo quiere instalar → camino recomendado:** pasá a
+  `/reto-pagina-codex`. Codex genera las imágenes con el plan de ChatGPT
+  del alumno y sale la página Premium Persuasiva. No gasta las imágenes
+  IA de Oktopus. Los puntos 1 a 3 de esta skill (precio, pixel, importar)
+  ya quedaron hechos: no se repiten.
+- **No → seguí acá** con las imágenes de Oktopus (puntos 4b a 8).
+
+## 4b. Generar el banco de imágenes de la página — las 16, no 6
 
 Oktopus por defecto genera SOLO 6 imágenes. Hay 10 más con gatillos mentales
 que nadie recibe si no las pide. Acá se piden siempre:
