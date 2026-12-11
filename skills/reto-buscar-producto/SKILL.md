@@ -75,9 +75,18 @@ recién para montar.
 3. *"¿Cuánto saldo tenés en Apify?"* → con eso definís cuántas búsquedas
    hacés (regla 2).
 
-Armá de 5 a 8 palabras de búsqueda de PRODUCTO FÍSICO, como las escribe un
-vendedor en su anuncio: "destapa cañerías", "corrector de postura", "pago
-contra entrega", "envío gratis hoy". Mostráselas y pedí su OK.
+Las búsquedas van en DOS tandas (así rinde más el saldo):
+
+- **Tanda A, para descubrir:** 3 a 5 frases que usa cualquier tienda de
+  contra entrega: "pago contra entrega", "pagas al recibir", "paga en
+  casa", "envío gratis hoy". Traen de todo (mucha ropa y servicios): sirven
+  para VER qué productos aparecen, no para decidir.
+- **Tanda B, para decidir:** con lo que salió, 6 a 8 búsquedas por NOMBRE
+  DE PRODUCTO ("adhesivo de mármol", "reparador de cuero"). Esta es la
+  que muestra cuántas tiendas lo venden y la que se repite por país.
+
+Si el alumno ya trae productos en mente, saltá directo a la tanda B.
+Mostrale las frases y pedí su OK antes de cada tanda.
 
 ## 2. Radar: qué se está vendiendo (Apify)
 
@@ -109,6 +118,11 @@ https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=C
 **Ruido que se descarta:** aplicaciones y juegos, marcas grandes (Amazon,
 Mercado Libre, Falabella), clínicas y servicios locales, cursos, y anuncios
 con textos rotos tipo `{{product.brand}}`.
+
+En la tanda A la señal que más aparece es la antigüedad (anuncios con
+meses activos); la de "muchas tiendas" y "más de 30 anuncios" se ve recién
+en la tanda B. Avisale al alumno que Apify puede tardar varios minutos
+con muchas búsquedas: *"esto se demora, no cierres la ventana"*.
 
 Quedate con 5 a 10 candidatos. Para cada uno: nombre del producto, tienda
 que más lo pauta, cuántos anuncios activos, link a 1-2 anuncios, y el
@@ -159,6 +173,13 @@ devuelva (usá los nombres de campo reales, no los inventes):
    ganancia. Un mismo producto puede estar al triple entre dos proveedores.
 4. Si la herramienta muestra el tipo de proveedor (verificado, premium,
    exclusivo), preferí verificado o superior.
+
+**Si el MCP de Dropi no está conectado**, hay un camino de respaldo por
+Oktopus: `okto_dropi_connection` muestra qué tiendas tienen Dropi vigente,
+y con el `store_id` de una de esas, `okto_dropi_products_search` busca en
+el Dropi de ese país y `okto_dropi_product_get` trae la ficha. Da costo,
+precio sugerido, descripción y fotos; NO da el nombre del proveedor ni las
+existencias. Decile al alumno qué camino estás usando y qué le falta.
 
 **Lo que hoy NO trae el MCP de Dropi:** unidades vendidas, ranking de
 productos ni calificación o historial del proveedor. Si no viene en la
