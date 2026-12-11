@@ -30,6 +30,7 @@ Esteban estuviera sentado al lado tuyo.
 | 4 | **MCP de Oktopus** conectado a Claude | No te estreses: `/reto-0-requisitos` te lo conecta — solo necesitas tu API key de Oktopus (Configuración → Plataforma de agentes → API keys). Guía completa: [oktopus.lat/docs/quickstart](https://oktopus.lat/docs/quickstart) |
 | 5 | **Conector oficial de Meta Ads** conectado | claude.ai → Ajustes → Conectores → "Meta Ads" (con TU Facebook) |
 | 6 | En tu Facebook: página, Instagram conectado, Business Manager, **pixel creado** y **cuenta publicitaria con método de pago** | business.facebook.com |
+| 7 | (Opcional) Cuenta de **Whop** con el enlace de la comunidad, para cobrar por adelantado con tarjeta | [whop.com/start/?code=DLDNNZ](https://whop.com/start/?code=DLDNNZ) — `/reto-whop` te guía |
 
 No te preocupes si te falta algo: el primer comando lo revisa TODO por ti y
 te dice exactamente qué falta y cómo resolverlo.
@@ -66,6 +67,10 @@ guía para hacerlas): una cuenta gratis de **Apify** (apify.com) y tu cuenta
 de **Dropi** conectada con el MCP oficial ([dropi.co/mcp-claude](https://dropi.co/mcp-claude)).
 
 Y con tu campaña activa, **todos los días**: `/reto-4-optimizacion`
+
+¿Quieres cobrar también **por adelantado con tarjeta**, además del pago
+contra entrega? → `/reto-whop` te ayuda a sacar tu llave de Whop y te crea
+el producto, el precio y el enlace de pago.
 
 ¿Cerraste la ventana y no sabes dónde ibas? → `/reto-diagnostico`
 
