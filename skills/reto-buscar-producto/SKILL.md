@@ -77,16 +77,27 @@ recién para montar.
 
 Las búsquedas van en DOS tandas (así rinde más el saldo):
 
-- **Tanda A, para descubrir:** 3 a 5 frases que usa cualquier tienda de
-  contra entrega: "pago contra entrega", "pagas al recibir", "paga en
-  casa", "envío gratis hoy". Traen de todo (mucha ropa y servicios): sirven
-  para VER qué productos aparecen, no para decidir.
+- **Tanda A, para descubrir:** 5 o 6 frases sacadas AL AZAR del banco de
+  palabras de esta skill, `references/palabras-radar.md` (300 frases: las
+  mismas que usa el buscador de productos de Oktopus, más las promesas de
+  anuncio por nicho). Elegilas con un comando, no "de memoria": si las
+  elegís vos, siempre caés en las mismas y el alumno ve lo mismo que todos.
+  Si el alumno dijo un tipo de producto, sacalas de esa sección del banco;
+  si dijo "abierto", de todo el archivo. Cada frase es algo que las tiendas
+  escriben en sus anuncios, así que trae los productos que hoy se venden
+  con esa promesa.
 - **Tanda B, para decidir:** con lo que salió, 6 a 8 búsquedas por NOMBRE
   DE PRODUCTO ("adhesivo de mármol", "reparador de cuero"). Esta es la
   que muestra cuántas tiendas lo venden y la que se repite por país.
 
+Las frases genéricas de contra entrega ("pago contra entrega", "pagas al
+recibir") NO sirven para descubrir: en la prueba del 11-dic-2026 trajeron
+sobre todo ropa y servicios. No las uses como tanda A.
+
 Si el alumno ya trae productos en mente, saltá directo a la tanda B.
-Mostrale las frases y pedí su OK antes de cada tanda.
+Mostrale las frases y pedí su OK antes de cada tanda. Si repite el radar
+otro día, volvé a sacar frases al azar: cada corrida debe mirar un rincón
+distinto del mercado.
 
 ## 2. Radar: qué se está vendiendo (Apify)
 
@@ -119,9 +130,9 @@ https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=C
 Mercado Libre, Falabella), clínicas y servicios locales, cursos, y anuncios
 con textos rotos tipo `{{product.brand}}`.
 
-En la tanda A la señal que más aparece es la antigüedad (anuncios con
-meses activos); la de "muchas tiendas" y "más de 30 anuncios" se ve recién
-en la tanda B. Avisale al alumno que Apify puede tardar varios minutos
+En la tanda A fijate sobre todo en la antigüedad (anuncios con meses
+activos) y en qué producto se repite; la de "muchas tiendas" y "más de 30
+anuncios" se confirma en la tanda B. Avisale al alumno que Apify puede tardar varios minutos
 con muchas búsquedas: *"esto se demora, no cierres la ventana"*.
 
 Quedate con 5 a 10 candidatos. Para cada uno: nombre del producto, tienda
