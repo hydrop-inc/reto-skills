@@ -5,17 +5,19 @@
   },
   "metadata": {
     "description": "Skills oficiales del Reto de 0 a 5 Millones — monta y opera tu tienda de dropshipping contra entrega con Oktopus, Dropi y Meta Ads, guiado paso a paso.",
-    "version": "1.0.5"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "reto",
-      "description": "El mentor del Reto de 0 a 5 Millones: verifica tus requisitos, importa tu producto de Dropi a Oktopus con precio inteligente, crea tu landing con pixel, arma tu banco de creativos y copies, sube tus campañas a Meta (siempre pausadas) y te acompaña en la optimización diaria.",
+      "description": "El mentor del Reto de 0 a 5 Millones: busca tu producto con datos reales (Apify + MCP de Dropi), verifica tus requisitos, importa tu producto de Dropi a Oktopus con precio inteligente, crea tu landing con pixel (o tu página Persuasiva con imágenes hechas por Codex), arma tu banco de creativos y copies, sube tus campañas a Meta (siempre pausadas) y te acompaña en la optimización diaria.",
       "source": "./",
       "strict": false,
       "skills": [
+        "./skills/reto-buscar-producto",
         "./skills/reto-0-requisitos",
         "./skills/reto-1-producto",
+        "./skills/reto-pagina-codex",
         "./skills/reto-2-creativos",
         "./skills/reto-3-campana",
         "./skills/reto-4-optimizacion",
