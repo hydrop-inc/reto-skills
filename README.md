@@ -30,7 +30,7 @@ Esteban estuviera sentado al lado tuyo.
 | 4 | **MCP de Oktopus** conectado a Claude | No te estreses: `/reto-0-requisitos` te lo conecta — solo necesitas tu API key de Oktopus (Configuración → Plataforma de agentes → API keys). Guía completa: [oktopus.lat/docs/quickstart](https://oktopus.lat/docs/quickstart) |
 | 5 | **Conector oficial de Meta Ads** conectado | claude.ai → Ajustes → Conectores → "Meta Ads" (con TU Facebook) |
 | 6 | En tu Facebook: página, Instagram conectado, Business Manager, **pixel creado** y **cuenta publicitaria con método de pago** | business.facebook.com |
-| 7 | (Opcional) Cuenta de **Whop** con el enlace de la comunidad, para cobrar por adelantado con tarjeta | [whop.com/start/?code=DLDNNZ](https://whop.com/start/?code=DLDNNZ) — `/reto-whop` te guía |
+| 7 | (Opcional) **Pago anticipado** activado, para cobrar con tarjeta antes de enviar | Oktopus → Configuración → [Pago anticipado](https://www.oktopus.lat/app/configuracion?cat=pago-anticipado). No necesitas cuenta de Whop: `/reto-whop` te guía |
 
 No te preocupes si te falta algo: el primer comando lo revisa TODO por ti y
 te dice exactamente qué falta y cómo resolverlo.
@@ -69,8 +69,9 @@ de **Dropi** conectada con el MCP oficial ([dropi.co/mcp-claude](https://dropi.c
 Y con tu campaña activa, **todos los días**: `/reto-4-optimizacion`
 
 ¿Quieres cobrar también **por adelantado con tarjeta**, además del pago
-contra entrega? → `/reto-whop` te ayuda a sacar tu llave de Whop y te crea
-el producto, el precio y el enlace de pago.
+contra entrega? → `/reto-whop` te guía para activar el botón **"Pagar ahora"**
+en tu página de Oktopus, te ayuda a elegir el descuento y te dice cuánta
+plata tienes.
 
 ¿Cerraste la ventana y no sabes dónde ibas? → `/reto-diagnostico`
 
