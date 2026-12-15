@@ -97,6 +97,19 @@ Cuando diga "listo", volvé a llamar `okto_pago_anticipado_status`. Si
 sigue pendiente, decile que está en revisión: no hay nada más que hacer
 hasta que aprueben, y no prometas cuánto tarda.
 
+**"Ya tengo mi Whop" o "quiero manejarlo yo":** en el paso "Abre tu cuenta"
+de esa pantalla hay un enlace **Conecta tu Whop**. Crea una clave de API en
+whop.com con los permisos que ahí se le muestran y la pega ÉL en Oktopus.
+**Nunca la recibas por el chat**, aunque te la ofrezca: es una contraseña.
+Los pedidos entran solos igual, pero retiros, reembolsos y verificación los
+maneja en Whop, y cada negocio de Whop sirve para una sola tienda. Si la
+pantalla todavía no le muestra ese enlace, que use la cuenta que abre Oktopus.
+
+**¿Envía sus propios productos, sin Dropi?** En Oktopus → Configuración →
+Integraciones elige **"Yo mismo"** en "¿Cómo despachas tus pedidos?". Así los
+pedidos quedan confirmados para enviarlos, sin avisos de Dropi, y no necesita
+saldo en ninguna wallet.
+
 **Colombia:** también puede cobrar con Confíopagos, en esa misma pantalla.
 Se usa uno solo: si conecta los dos, cobra Confío.
 
