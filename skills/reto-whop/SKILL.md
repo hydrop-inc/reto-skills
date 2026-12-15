@@ -65,8 +65,9 @@ Contáselo corto y esperá su "dale". Los datos de su tienda están en
   Si está en la lista, NO lo actives: pueden suspenderle la cuenta con
   plata adentro. Que siga solo con contra entrega.
 - **La tarifa.** Whop descuenta la suya de cada venta: calculá entre 4 % y
-  8 % según el país, el medio de pago y el valor del pedido. Oktopus no
-  cobra comisión aparte.
+  8 % según el país, el medio de pago y el valor del pedido. Oktopus
+  descuenta además el 1 % de esas ventas. El contra entrega no tiene
+  comisión.
 - **El tiempo.** Cada venta queda "por liberar" unos días antes de poder
   retirarla.
 - **El saldo en Dropi.** Un pedido pagado sale sin recaudo, así que en la
@@ -122,6 +123,7 @@ Se usa uno solo: si conecta los dos, cobra Confío.
    |---|---|---|
    | Precio que paga el cliente | {precio} | {precio − descuento} |
    | Tarifa de Whop | – | 4 % a 8 % |
+   | Comisión de Oktopus | – | 1 % |
    | Costo + flete | {…} | {…} |
    | Queda | {…} | {…} |
 
