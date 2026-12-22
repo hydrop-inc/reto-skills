@@ -6,7 +6,7 @@ anuncios, así que al buscarla aparecen los productos que hoy se están
 vendiendo con esa promesa.
 
 Cada frase va en su propia línea, empezando por `- `. Para elegir al azar
-de verdad (no "de memoria"), usá un comando sobre este archivo, por ejemplo:
+de verdad (no "de memoria"), usa un comando sobre este archivo, por ejemplo:
 
 ```
 grep "^- " palabras-radar.md | sort -R | head -6
@@ -186,7 +186,7 @@ Oktopus. Son las que mejor rinden: casi todas nombran un producto concreto.
 
 ## Parte 2 · Promesas de anuncio por nicho (172)
 
-Frases más abiertas. Traen más variedad y también más ruido: usalas cuando
+Frases más abiertas. Traen más variedad y también más ruido: úsalas cuando
 la parte 1 ya no muestre nada nuevo.
 
 ### Salud y fitness

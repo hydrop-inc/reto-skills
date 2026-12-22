@@ -4,7 +4,7 @@ Etapa: **N1** descubrir (no conoce el problema o no sabe que tiene solución) ·
 
 Regla del algoritmo de Meta (Andrómeda): dos anuncios cuentan como distintos si cambian la escena o persona, el formato, lo primero que se ve o la razón de compra. Cambiar solo el titular o el color no cuenta.
 
-Los marcados con ✅ se usaron en una tanda real que vendió desde el primer día (ver `caso-ejemplo.md`). Los ejemplos son de ese caso, un producto íntimo masculino: adaptá cada uno al producto del alumno.
+Los marcados con ✅ se usaron en una tanda real que vendió desde el primer día (ver `caso-ejemplo.md`). Los ejemplos son de ese caso, un producto íntimo masculino: adapta cada uno al producto del alumno.
 
 | Formato | Etapa | Qué es | Ejemplo |
 |---|---|---|---|

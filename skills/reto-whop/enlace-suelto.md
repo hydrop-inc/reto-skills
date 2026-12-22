@@ -5,13 +5,13 @@ WhatsApp, fuera de su página de Oktopus. Para su página NO hace falta nada
 de esto: el botón "Pagar ahora" se activa en Configuración → Pago
 anticipado (ver `SKILL.md`).
 
-**Decíselo antes de arrancar:** un pago hecho en un enlace suelto no crea
+**Díselo antes de arrancar:** un pago hecho en un enlace suelto no crea
 el pedido en Oktopus ni en Dropi, y Meta no ve esa venta. Cada pedido se
 carga a mano. Acá sí necesita su propia cuenta de Whop y una llave: no es
 la misma cuenta que le abre Oktopus, y el saldo va por separado.
 
 **Comisiones** (leídas en la documentación de Whop el 11-dic-2026; antes
-de decirle un número al alumno, abrí la página y confirmalo, porque
+de decirle un número al alumno, abre la página y confírmalo, porque
 cambian):
 - Tarjeta en Argentina, Chile, Colombia, Costa Rica, Guatemala, México y
   Uruguay: 2,9 % + US$0,30 por pago aprobado. República Dominicana y
@@ -21,7 +21,7 @@ cambian):
   tarjeta de otro país) y 1 % por cambio de moneda (2 % en Argentina).
   Según Whop, un precio en moneda local de Latinoamérica normalmente suma
   ese cambio de moneda.
-- Si el país del alumno no está en esa tabla, no adivines: mandalo a la
+- Si el país del alumno no está en esa tabla, no adivines: mándalo a la
   página.
 - Fuente: docs.whop.com/payments-and-billing/fees/regional-fees y
   docs.whop.com/fees (ahí están también los costos de retiro).
@@ -41,18 +41,18 @@ Esta skill no configura impuestos.
    llamadas la leen de ahí con `$(cat ~/.reto-whop-llave)`. Nunca uses
    `curl -v`, `--trace` ni `set -x`: imprimen la llave.
 3. **Todo lo que se crea se muestra antes y se confirma.** Nombre, precio
-   y moneda en una tabla, y esperás el "dale" del alumno.
+   y moneda en una tabla, y esperas el "dale" del alumno.
 4. **Nunca digas que algo quedó hecho sin el dato real que lo prueba:** el
    `id` que devolvió Whop y el enlace abierto. Si una llamada falla,
-   mostrá el mensaje de error tal cual.
-5. **Una creación que falla no se repite a ciegas.** Primero listá lo que
+   muestra el mensaje de error tal cual.
+5. **Una creación que falla no se repite a ciegas.** Primero lista lo que
    hay (puede haber quedado creado). Así no quedan productos duplicados.
 6. **Esta skill no reembolsa, no retira plata, no borra nada en Whop y no
    cambia precios ya creados.** Eso lo hace el alumno en su panel.
 7. **Nada de promesas de ingresos.** Ni al alumno ni en los textos que le
    escribas para sus clientes.
 8. **La API de Whop cambia seguido.** Si una llamada responde que un campo
-   o la versión no existe, no inventes otro: leé la referencia
+   o la versión no existe, no inventes otro: lee la referencia
    (docs.whop.com/api-reference/overview.md) antes de volver a llamar.
 
 Todas las llamadas van a `https://api.whop.com/api/v1` con estas dos
@@ -65,13 +65,13 @@ cabeceras (la versión es la que se revisó al escribir esta skill):
 
 ## Paso 1 — La cuenta de Whop (la crea el alumno, con SUS datos)
 
-Preguntá: *"¿Ya tenés cuenta de Whop para vender?"*
+Pregunta: *"¿Ya tienes cuenta de Whop para vender?"*
 
 **Si no tiene**, que la cree con el enlace de la comunidad:
 
 **https://whop.com/start/?code=DLDNNZ**
 
-Decile: *"Es el enlace de referido de la comunidad. La cuenta es tuya: va
+Dile: *"Es el enlace de referido de la comunidad. La cuenta es tuya: va
 con TU correo, TU nombre y TUS datos, nunca con los de otra persona."*
 Si Whop le pregunta cómo va a usarlo, la opción que corresponde es la de
 usar Whop solo para procesar pagos (**Use Whop for payment processing
@@ -87,34 +87,34 @@ compartir un enlace de pago. Guía:
 docs.whop.com/manage-your-business/manage-payouts/set-up-payouts
 
 ⚠️ Con qué enlace creó la cuenta NO se puede comprobar con ninguna
-herramienta: es declaración del alumno. Anotá su respuesta y la fecha en
-el archivo de seguimiento. Vos no llenás formularios de identidad ni
-subís documentos por él.
+herramienta: es declaración del alumno. Anota su respuesta y la fecha en
+el archivo de seguimiento. Tú no llenas formularios de identidad ni
+subes documentos por él.
 
 ## Paso 2 — Sacar la llave de API (la saca el alumno, en su panel)
 
-Decile estos pasos, uno por uno:
+Dile estos pasos, uno por uno:
 
-1. Entrá a **whop.com/dashboard/developer** con tu cuenta. Es la sección
+1. Entra a **whop.com/dashboard/developer** con tu cuenta. Es la sección
    **Developer** del panel de tu negocio.
-2. En el bloque **Account API Keys**, tocá **Create**.
-3. Ponele un nombre que reconozcas después: `Claude Code - Reto`.
-4. En los permisos NO elijas el rol **Admin**. Elegí permisos a medida y
-   marcá solo estos seis:
+2. En el bloque **Account API Keys**, toca **Create**.
+3. Ponle un nombre que reconozcas después: `Claude Code - Reto`.
+4. En los permisos NO elijas el rol **Admin**. Elige permisos a medida y
+   marca solo estos seis:
    - `company:basic:read` (ver a qué empresa pertenece la llave)
    - `access_pass:basic:read` y `access_pass:create` (ver y crear productos)
    - `plan:basic:read` y `plan:create` (ver y crear precios)
    - `payment:basic:read` (ver quién pagó)
-5. Creá la llave y **copiala** apenas Whop te la muestre (empieza con
+5. Crea la llave y **cópiala** apenas Whop te la muestre (empieza con
    `apik_`; después solo se ve tapada).
-6. **No me la pegues en el chat.** Dejala copiada y escribime "listo".
+6. **No me la pegues en el chat.** Déjala copiada y escríbeme "listo".
 
 Si el panel muestra los permisos con nombre en vez de código: "access
 pass" son los productos y "plan" son los precios (Whop hoy los llama
 *variants*). Si de verdad no encuentra los permisos a medida, puede
 crearla con el rol Admin, pero entonces al terminar la borra (ver Cierre).
 
-Cuando diga "listo", guardala vos desde el portapapeles, sin mostrarla:
+Cuando diga "listo", guárdala tú desde el portapapeles, sin mostrarla:
 
 ```bash
 # Mac
@@ -123,7 +123,7 @@ pbpaste | tr -d '[:space:]' > ~/.reto-whop-llave && chmod 600 ~/.reto-whop-llave
 powershell.exe -NoProfile -Command Get-Clipboard | tr -d '[:space:]' > ~/.reto-whop-llave
 ```
 
-Comprobá que quedó bien sin imprimirla:
+Comprueba que quedó bien sin imprimirla:
 
 ```bash
 grep -q '^apik_' ~/.reto-whop-llave && echo "llave guardada" || echo "eso no es una llave de Whop"
@@ -132,8 +132,8 @@ grep -q '^apik_' ~/.reto-whop-llave && echo "llave guardada" || echo "eso no es 
 Si dice que no es una llave, el portapapeles tenía otro texto: que la
 copie de nuevo.
 
-Si igual la pegó en el chat: guardala en ese archivo, no la repitas y
-seguí. Al terminar, recomendale borrarla y crear una nueva.
+Si igual la pegó en el chat: guárdala en ese archivo, no la repitas y
+sigue. Al terminar, recomiéndale borrarla y crear una nueva.
 
 Otra puerta que existe: Whop tiene un conector oficial para Claude que
 entra con el navegador, sin llave (docs.whop.com/developer/guides/plugins/claude-code).
@@ -148,20 +148,20 @@ curl -sS https://api.whop.com/api/v1/accounts/me \
   -H "Api-Version-Date: 2026-12-09-3"
 ```
 
-Mostrale al alumno una tabla con lo que devuelva: nombre de la empresa
+Muéstrale al alumno una tabla con lo que devuelva: nombre de la empresa
 (`title`), su identificador (`id`, empieza con `biz_`), su dirección
-pública (`route`) y su estado (`status`). Preguntá textual: *"¿Esta es tu
-empresa?"* Solo con su "sí" se sigue. Guardá el `biz_…`: va en todas las
+pública (`route`) y su estado (`status`). Pregunta textual: *"¿Esta es tu
+empresa?"* Solo con su "sí" se sigue. Guarda el `biz_…`: va en todas las
 llamadas que siguen.
 
 - **401** → la llave está mal copiada, o la creó en el entorno de pruebas
   (sandbox.whop.com) y no en whop.com. Que la saque de nuevo.
 - **403** → a la llave le falta `company:basic:read`.
-- `status` dice `suspended` → pará y mostrale lo que dice Whop.
-- Si la respuesta trae `verification`, mostrá ese estado. Si no viene, no
+- `status` dice `suspended` → detente y muéstrale lo que dice Whop.
+- Si la respuesta trae `verification`, muestra ese estado. Si no viene, no
   lo inventes: que lo mire en Dashboard → Balances.
 
-Después revisá los permisos, también en lectura:
+Después revisa los permisos, también en lectura:
 
 ```bash
 curl -sS "https://api.whop.com/api/v1/permissions?resource_id=BIZ_ID&actions=access_pass:basic:read,access_pass:create,plan:basic:read,plan:create,payment:basic:read" \
@@ -169,18 +169,18 @@ curl -sS "https://api.whop.com/api/v1/permissions?resource_id=BIZ_ID&actions=acc
   -H "Api-Version-Date: 2026-12-09-3"
 ```
 
-Cada permiso vuelve con `granted: true` o `false`. Si falta alguno, decile
+Cada permiso vuelve con `granted: true` o `false`. Si falta alguno, dile
 cuál y que edite la llave en el mismo panel. No sigas con permisos a
 medias.
 
 ## Paso 4 — Producto, precio y enlace de pago
 
-**1. De dónde sale el precio.** Buscá `~/reto-0-a-5m/reto-*.md`. Si hay
-uno, tomá de ahí el nombre del producto, el precio y la moneda de la
-tienda. Si hay varios, preguntá cuál. Si no hay ninguno, preguntale nombre
-y precio, y avisale que el precio del reto se calcula en `/reto-1-producto`.
+**1. De dónde sale el precio.** Busca `~/reto-0-a-5m/reto-*.md`. Si hay
+uno, toma de ahí el nombre del producto, el precio y la moneda de la
+tienda. Si hay varios, pregunta cuál. Si no hay ninguno, pregúntale nombre
+y precio, y avísale que el precio del reto se calcula en `/reto-1-producto`.
 
-**2. Confirmar antes de crear.** Mostrá esta tabla y esperá su "dale":
+**2. Confirmar antes de crear.** Muestra esta tabla y espera su "dale":
 
 | Qué | Valor |
 |---|---|
@@ -191,12 +191,12 @@ y precio, y avisale que el precio del reto se calcula en `/reto-1-producto`.
 | Pide dirección de envío | sí |
 | Pregunta el WhatsApp del cliente | sí |
 
-Preguntale si cobra lo mismo que en contra entrega o con un descuento por
+Pregúntale si cobra lo mismo que en contra entrega o con un descuento por
 pagar antes: lo decide él. Otra oferta (2 unidades) es otro precio con su
-propio enlace; arrancá con una.
+propio enlace; arranca con una.
 
 **3. Mirar qué hay.** `GET /products?account_id=BIZ_ID&first=50`. Si ya
-existe un producto con ese nombre, usá ese `prod_…` y no crees otro.
+existe un producto con ese nombre, usa ese `prod_…` y no crees otro.
 
 **4. Crear el producto.** `POST /products`:
 
@@ -210,7 +210,7 @@ existe un producto con ese nombre, usá ese `prod_…` y no crees otro.
 ```
 
 `hidden` = no aparece en la vitrina pública de Whop; se compra solo con el
-enlace. Guardá el `id` que devuelve (`prod_…`).
+enlace. Guarda el `id` que devuelve (`prod_…`).
 
 **5. Crear el precio** (Whop lo llama *variant*; su `id` empieza con
 `plan_`). `POST /variants`:
@@ -236,13 +236,13 @@ enlace. Guardá el `id` que devuelve (`prod_…`).
 - `initial_price` va en la moneda tal como se lee: `89900` son 89.900
   pesos, `24.90` son 24 dólares con 90. Mínimo 1 en la moneda.
 - `currency` en minúsculas, la misma de la tienda.
-- En las dos creaciones mandá la cabecera `Idempotency-Key` con un texto
+- En las dos creaciones manda la cabecera `Idempotency-Key` con un texto
   único (por ejemplo el que da `uuidgen`). Si se corta la conexión,
-  reintentá con ESE MISMO texto: Whop devuelve la respuesta original en
+  reintenta con ESE MISMO texto: Whop devuelve la respuesta original en
   vez de crear otro.
 
 **6. El enlace.** La respuesta del precio trae `purchase_url`: ese es el
-enlace de pago. Volvé a leerlo con `GET /variants/plan_…` y mostrale al
+enlace de pago. Vuelve a leerlo con `GET /variants/plan_…` y muéstrale al
 alumno EXACTAMENTE lo creado, con los valores que devuelve Whop:
 
 | Producto | `prod_…` · {title} |
@@ -250,8 +250,8 @@ alumno EXACTAMENTE lo creado, con los valores que devuelve Whop:
 | Precio | `plan_…` · {initial_price} {currency} · pago único |
 | Enlace de pago | {purchase_url} |
 
-**7. Probar el enlace sin pagar.** Abrilo vos (es una página pública) y
-confirmá que responde. Que el alumno lo abra en su celular y confirme que
+**7. Probar el enlace sin pagar.** Ábrelo tú (es una página pública) y
+confirma que responde. Que el alumno lo abra en su celular y confirme que
 ve su producto, su precio y que le pide dirección y WhatsApp. **Que no
 pague todavía:** en whop.com todo cobro es plata real. Para probar un
 pago completo sin plata real existe el entorno de pruebas de Whop, con
@@ -261,10 +261,10 @@ Si el enlace no abre el pago, hay un segundo camino: `POST
 /checkout_configurations` con `{"account_id":"biz_…","variant_id":"plan_…"}`
 devuelve otro `purchase_url` (la llave necesita además el permiso
 `checkout_configuration:create`). Sirve también para mandar al cliente a
-una página de gracias con `redirect_url`. Si tampoco abre, mostrá el error
-y pará.
+una página de gracias con `redirect_url`. Si tampoco abre, muestra el error
+y detente.
 
-**8. Anotar.** En `~/reto-0-a-5m/reto-{slug}.md` agregá: empresa (`biz_…`),
+**8. Anotar.** En `~/reto-0-a-5m/reto-{slug}.md` agrega: empresa (`biz_…`),
 `prod_…`, `plan_…`, precio, moneda, enlace y fecha. **La llave no.**
 
 ## Paso 5 — Cómo usar el enlace
@@ -278,13 +278,13 @@ y pará.
 - **En el texto del anuncio:** "Paga al recibir o con tarjeta". El destino
   del anuncio sigue siendo su página.
 
-**El límite de hoy, sin vueltas (decíselo así):**
+**El límite de hoy, sin vueltas (díselo así):**
 
 1. **Un pago hecho en este enlace NO crea el pedido en Oktopus ni en
    Dropi.** Nadie despacha solo. Después de cada pago, el alumno lo ve en
-   su panel de Whop (**Dashboard → Payments**) o te lo pide a vos:
+   su panel de Whop (**Dashboard → Payments**) o te lo pide a ti:
    `GET /payments?product_id=prod_…&status=paid&first=20`. De cada pago
-   mostrá fecha, monto, dirección de envío y teléfono, sin inventar lo que
+   muestra fecha, monto, dirección de envío y teléfono, sin inventar lo que
    no venga. El correo del comprador solo viene si la llave tiene además
    `member:email:read`. La respuesta del WhatsApp puede no venir por la
    API: se ve en el panel.
@@ -295,7 +295,7 @@ y pará.
    página y pagó después por el enlace), hay que pasarlo a SIN RECAUDO
    antes de que salga. Si sale con recaudo, le cobran dos veces.
 4. Si el alumno no sabe cargar o cambiar un pedido sin recaudo, que lo
-   pregunte ANTES de ofrecer el enlace: usá `okto_support_ask`.
+   pregunte ANTES de ofrecer el enlace: usa `okto_support_ask`.
 5. **Meta no ve estas ventas:** el pago pasa en whop.com, fuera del pixel
    de su página. Whop tiene su propia conexión con Meta en el panel; esta
    skill no la configura.
@@ -303,17 +303,17 @@ y pará.
 
 ## Cierre del enlace suelto
 
-Anotá en el archivo de seguimiento: cuenta de Whop (con el enlace de la
+Anota en el archivo de seguimiento: cuenta de Whop (con el enlace de la
 comunidad: sí/no, declarado), empresa, producto, precio y enlace.
 
 Si la llave quedó con rol Admin o pasó por el chat: que la borre en
-**whop.com/dashboard/developer**, y borrá el archivo con
+**whop.com/dashboard/developer**, y borra el archivo con
 `rm ~/.reto-whop-llave`. Si quedó con los seis permisos, puede quedarse
 para crear más enlaces.
 
-Cerrá con:
+Cierra con:
 
 > **Tu enlace de pago de {producto} es {enlace}: {precio} {moneda}, pago
-> único con tarjeta. Acordate: cada pago que entre por ahí lo cargás vos en
-> Dropi SIN RECAUDO. Si querés que entren solos, activá "Pagar ahora" en tu
-> página: escribí `/reto-whop`.**
+> único con tarjeta. Acuérdate: cada pago que entre por ahí lo cargas tú en
+> Dropi SIN RECAUDO. Si quieres que entren solos, activa "Pagar ahora" en tu
+> página: escribe `/reto-whop`.**
