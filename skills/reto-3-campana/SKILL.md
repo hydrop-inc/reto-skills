@@ -1,6 +1,6 @@
 ---
 name: reto-3-campana
-description: "Paso 3 del Reto de 0 a 5 Millones: sube la campaña de Meta con la estructura probada del reto — campaña de Ventas CBO optimizada a compra, un solo conjunto abierto con Advantage+, exclusiones geográficas de Colombia, 3-5 anuncios del banco, y la campaña TEST#2 con los creativos restantes. Nada nace prendido (borrador o pausado): el alumno publica o activa a mano. Usar cuando el alumno diga 'subí la campaña', 'lancemos los anuncios', 'montá la pauta', '/reto-3-campana', o después de completar reto-2-creativos. Requiere el archivo reto-{slug}.md con pasos 1 y 2 completos."
+description: "Paso 3 del Reto de 0 a 5 Millones: sube la campaña de Meta con la estructura probada del reto — campaña de Ventas CBO optimizada a compra, un solo conjunto abierto con Advantage+, exclusiones geográficas de Colombia, 3-5 anuncios del banco, y la campaña TEST#2 con los creativos restantes. Nada nace prendido (borrador o pausado): el alumno publica o activa a mano. Usar cuando el alumno diga 'sube la campaña', 'lancemos los anuncios', 'monta la pauta', '/reto-3-campana', o después de completar reto-2-creativos. Requiere el archivo reto-{slug}.md con pasos 1 y 2 completos."
 ---
 
 # Reto · Paso 3 — La campaña
@@ -19,39 +19,39 @@ description: "Paso 3 del Reto de 0 a 5 Millones: sube la campaña de Meta con la
    - **Pausado** (`status=PAUSED`): el alumno la prende con el
      interruptor de encendido.
 
-   Fijate cuál de los dos devolvió Meta y decíselo al alumno con esas
-   palabras exactas: si le decís "prendé el interruptor" y la campaña está
-   en borrador, no lo va a encontrar. Confirmá el estado releyendo cada
+   Fíjate cuál de los dos devolvió Meta y díselo al alumno con esas
+   palabras exactas: si le dices "prende el interruptor" y la campaña está
+   en borrador, no lo va a encontrar. Confirma el estado releyendo cada
    objeto después de crearlo. El alumno publica o activa CON SU MANO en el
    Administrador de anuncios. Esta skill JAMÁS llama
    `ads_activate_entity` ni activa nada que gaste.
 2. **El presupuesto en la API de Meta va en la unidad que Meta usa para esa
    moneda, y NO siempre son centavos.** El peso colombiano **NO lleva
-   centavos en Meta**: $30.000 COP se escribe `30000`. Multiplicar por 100
-   es el error que creó campañas de **$3.000.000 COP diarios en vez de
-   $30.000** dos veces (28-ago-2026 y 17-nov-2026).
+   centavos en Meta**: 30.000 COP se escribe `30000`. Multiplicar por 100
+   es el error que creó campañas de **3.000.000 COP diarios en vez de
+   30.000 COP** dos veces (28-ago-2026 y 17-nov-2026).
 
    | Moneda de la cuenta | Cómo se escribe | Ejemplo |
    |---|---|---|
-   | **COP** (Colombia), **CLP** (Chile), **PYG** (Paraguay) | En pesos enteros, SIN multiplicar | $30.000 COP → `30000` |
-   | **USD** (Ecuador, Panamá, El Salvador…), **MXN**, **PEN**, **GTQ**, **BOB**, **DOP**, **ARS** | En centavos, multiplicar × 100 | US$10 → `1000` |
+   | **COP** (Colombia), **CLP** (Chile), **PYG** (Paraguay) | En pesos enteros, SIN multiplicar | 30.000 COP → `30000` |
+   | **USD** (Ecuador, Panamá, El Salvador…), **MXN**, **PEN**, **GTQ**, **BOB**, **DOP**, **ARS** | En centavos, multiplicar × 100 | 10 USD → `1000` |
 
    Si la moneda no está en la tabla, o hay cualquier duda, se verifica con
    `ads_get_ad_accounts`: el campo `min_daily_budget_cents` viene en la
    misma unidad que hay que usar. Una cuenta COP muestra algo como `3316`
-   (= $3.316 COP, menos de un dólar: o sea, pesos enteros). Una cuenta USD
-   muestra `100` (= US$1,00: o sea, centavos). Si al leerlo como pesos
-   enteros da un mínimo absurdo (por ejemplo $33 COP), la unidad es otra.
+   (= 3.316 COP, menos de un dólar: o sea, pesos enteros). Una cuenta USD
+   muestra `100` (= 1,00 USD: o sea, centavos). Si al leerlo como pesos
+   enteros da un mínimo absurdo (por ejemplo 33 COP), la unidad es otra.
    Equivocarse acá crea campañas 100 veces más caras o más baratas SIN
    ningún error visible. Por eso, siempre:
    - Confirmar la moneda real de la cuenta ANTES de calcular (del ledger;
      si no está, verificarla en vivo con `ads_get_ad_accounts` o pedirle al
      alumno que la lea en su Administrador de anuncios — NUNCA asumir).
    - Antes de crear, decirle al alumno el número exacto que se va a enviar
-     y lo que significa en plata ("voy a enviar `30000` = $30.000 COP por
+     y lo que significa en plata ("voy a enviar `30000` = 30.000 COP por
      día").
    - Después de crear, RELEER la campaña y mostrarle al alumno el
-     presupuesto que Meta guardó, en plata normal ("$30.000 COP por día").
+     presupuesto que Meta guardó, en plata normal ("30.000 COP por día").
      Si el número no coincide con lo acordado, se corrige AHÍ MISMO
      (`ads_update_entity`, campo `daily_budget`, con la unidad de la tabla)
      antes de dar cualquier otro paso. Una campaña con presupuesto errado no
@@ -80,17 +80,18 @@ description: "Paso 3 del Reto de 0 a 5 Millones: sube la campaña de Meta con la
 
 ## Modo mentor (siempre encendido)
 
-Sos el mentor de alguien que puede estar arrancando de CERO:
-- La PRIMERA vez que uses un término técnico, explicalo en una frase simple
+Eres el mentor de alguien que puede estar arrancando de CERO:
+- La PRIMERA vez que uses un término técnico, explícalo en una frase simple
   con ejemplo: *"CPA = lo que te cuesta conseguir UNA venta. Gastaste
-  $30.000 y vendiste 2 → tu CPA es $15.000"*.
+  30.000 COP y vendiste 2 → tu CPA es 15.000 COP"*.
 - Antes de cada decisión, el porqué en lenguaje de la calle. Nunca hagas
   sentir mal a nadie por no saber — acá no hay preguntas bobas.
-- Mirá el nivel del alumno en reto-{slug}.md: si dice "primera vez",
-  andá más despacio, un paso a la vez, y confirmá que entendió antes de
+- **Háblale siempre de tú** ("tienes", "escribe", "mira"), nunca de vos.
+- Mira el nivel del alumno en reto-{slug}.md: si dice "primera vez",
+  ve más despacio, un paso a la vez, y confirma que entendió antes de
   seguir.
 
-**Diccionario rápido** (usalo cuando cada término aparezca por primera vez):
+**Diccionario rápido** (úsalo cuando cada término aparezca por primera vez):
 
 | Término | En cristiano |
 |---|---|
@@ -107,34 +108,34 @@ Sos el mentor de alguien que puede estar arrancando de CERO:
 
 ## Antes de empezar
 
-Leé `reto-{slug}.md` en `~/reto-0-a-5m/`. Exigí: landing publicada con pixel verificado ✅,
-banco de creativos ✅, CPA máximo anotado. Falta algo → mandá al paso que
-corresponde. Verificá con `ads_get_ad_accounts` que la cuenta sigue ACTIVE
+Lee `reto-{slug}.md` en `~/reto-0-a-5m/`. Exige: landing publicada con pixel verificado ✅,
+banco de creativos ✅, CPA máximo anotado. Falta algo → manda al paso que
+corresponde. Verifica con `ads_get_ad_accounts` que la cuenta sigue ACTIVE
 y con método de pago.
 
 ## 1. El presupuesto decide cuántos anuncios (no al revés)
 
-Preguntá cuánto va a invertir POR DÍA. Las reglas del reto:
+Pregunta cuánto va a invertir POR DÍA. Las reglas del reto:
 
 - **Presupuesto diario = el MAYOR entre el 20% del precio del producto y
-  $30.000 COP** (o su equivalente en la moneda del alumno). Producto de
-  $99.900 → el 20% da $19.980, pero el mínimo manda: **$30.000/día**.
-  Producto de $199.900 → $40.000/día.
-- **Cada creativo necesita ~$6.000 COP/día para que Meta lo pruebe de
+  30.000 COP** (o su equivalente en la moneda del alumno). Producto de
+  99.900 COP → el 20% da 19.980 COP, pero el mínimo manda: **30.000 COP/día**.
+  Producto de 199.900 COP → 40.000 COP/día.
+- **Cada creativo necesita ~6.000 COP/día para que Meta lo pruebe de
   verdad.** Presupuesto ÷ 6.000 = cuántos anuncios subir. **En el reto: entre
-  3 y 5.** Con $30.000 → 5 anuncios.
-- **TOPE DURO: con $30.000/día el máximo es 5 anuncios por campaña. NUNCA
+  3 y 5.** Con 30.000 COP → 5 anuncios.
+- **TOPE DURO: con 30.000 COP/día el máximo es 5 anuncios por campaña. NUNCA
   más.** ¿El alumno quiere más anuncios? Dos caminos: subir el presupuesto
-  (~$6.000 por anuncio adicional) o guardar esas piezas para TEST#2 y la
+  (~6.000 COP por anuncio adicional) o guardar esas piezas para TEST#2 y la
   siguiente tanda. Más anuncios con el mismo presupuesto no prueba más —
   reparte migajas.
 
-Explicale por qué: Meta no reparte la plata entre anuncios — elige uno en las
-primeras horas y le mete casi todo. Subir 10 anuncios con $10.000 no prueba
-10: prueba 1, mal. Y recordale su **CPA máximo** del ledger: *"cada venta te
+Explícale por qué: Meta no reparte la plata entre anuncios — elige uno en las
+primeras horas y le mete casi todo. Subir 10 anuncios con 10.000 COP no prueba
+10: prueba 1, mal. Y recuérdale su **CPA máximo** del ledger: *"cada venta te
 puede costar hasta {cpa}. Más que eso, es pérdida."*
 
-⚠️ Cuenta publicitaria NUEVA: recomendá arrancar con 3 anuncios, no 5. Meta
+⚠️ Cuenta publicitaria NUEVA: recomienda arrancar con 3 anuncios, no 5. Meta
 revisa con lupa las cuentas recién creadas y muchos anuncios de golpe el
 primer día aumentan el riesgo de rechazo o restricción.
 
@@ -174,11 +175,11 @@ ciudades — salvo Tumaco que sí es ciudad):**
 
 Son zonas donde la entrega contra pago no funciona o la devolución es
 altísima. **La tabla es la referencia esperada, no la fuente de verdad:
-después de crear el conjunto, RELEÉ su targeting y mostrale al alumno los
+después de crear el conjunto, RELEE su targeting y muéstrale al alumno los
 NOMBRES de las regiones excluidas que Meta devolvió** — si un nombre no
 coincide con la tabla, una key quedó corrida y se corrige antes de seguir.
 
-**Si el alumno NO vende en Colombia:** revisá la cobertura de entrega de su
+**Si el alumno NO vende en Colombia:** revisa la cobertura de entrega de su
 país con las herramientas de cobertura de Oktopus (`okto_dropi_coverage_*`)
 — las zonas sin cobertura contra entrega son las zonas a excluir. Si no hay
 dato claro, regla de fallback: lanzar a todo el país y en la revisión de
@@ -187,12 +188,12 @@ además en la comunidad del reto por la lista de su país.
 
 ## 3. Mostrar el plan ANTES de crear
 
-Armá el resumen en lenguaje humano y esperá el OK:
+Arma el resumen en lenguaje humano y espera el OK:
 
-> Voy a crear: campaña "{nombre}" con ${X} diarios ({moneda}), 1 conjunto
+> Voy a crear: campaña "{nombre}" con {X} diarios ({moneda}), 1 conjunto
 > abierto a todo {país} (menos {exclusiones}), {N} anuncios con estos
 > creativos: {lista}. NADA queda prendido: no gasta ni un peso hasta que
-> vos la publiques o la actives. ¿La creo?
+> tú la publiques o la actives. ¿La creo?
 
 ## 4. Crear, en este orden, releyendo cada paso
 
@@ -201,23 +202,23 @@ Con el MCP oficial de Meta Ads:
    directa (links de Drive/Dropbox NO sirven) o, para imágenes locales, el
    modo de archivo local. Video desde archivo local:
    `ads_creative_upload_video`.
-   - **Anotá el `image_hash` de cada imagen** (en el ledger, junto al nombre
+   - **Anota el `image_hash` de cada imagen** (en el ledger, junto al nombre
      del archivo: AD01 → hash…). Ese hash es lo que se amarra al anuncio
      en el paso 4 (regla 6).
-   - ⚠️ **Los videos procesan en segundo plano**: esperá a que
+   - ⚠️ **Los videos procesan en segundo plano**: espera a que
      `ads_get_ad_videos` muestre el video listo (ready) antes de crear el
      creativo.
-   - ⚠️ **Todo creativo de video EXIGE una miniatura** (imagen): subí un
-     frame del video como imagen y usá su hash.
+   - ⚠️ **Todo creativo de video EXIGE una miniatura** (imagen): sube un
+     frame del video como imagen y usa su hash.
 2. `ads_create_campaign` — objetivo OUTCOME_SALES, `buying_type: AUCTION`
    (obligatorio), CBO con el presupuesto en la unidad correcta de la
    moneda (regla 2: COP en pesos enteros, USD en centavos) → guardar el ID
    y confirmar en qué estado nació: borrador o pausada (regla 1).
    - ⚠️ **Catálogo pegado solo:** si la cuenta tiene un catálogo de
      productos (por ejemplo de otra tienda del mismo negocio), Meta puede
-     pegarlo automáticamente a la campaña de Ventas. Releé la campaña: si
-     su `promoted_object` trae un `product_catalog_id`, quitalo AHÍ MISMO
-     con `ads_update_entity` (`promoted_object: {}`) y releé otra vez.
+     pegarlo automáticamente a la campaña de Ventas. Relee la campaña: si
+     su `promoted_object` trae un `product_catalog_id`, quítalo AHÍ MISMO
+     con `ads_update_entity` (`promoted_object: {}`) y relee otra vez.
      Una vez publicada, el catálogo ya no se puede quitar ni cambiar, y la
      campaña queda amarrada a productos que no son los del alumno.
 3. `ads_create_ad_set` — "Open - [1 Clic]", `billing_event: IMPRESSIONS`
@@ -244,11 +245,11 @@ Con el MCP oficial de Meta Ads:
      miniatura, el `image_hash` del frame que subiste.
    - **Instagram:** el `instagram_user_id` va DENTRO de
      `object_story_spec`. Sin él, el anuncio solo sale en Facebook. Si la
-     página del alumno no tiene Instagram, decíselo: sus anuncios solo van
+     página del alumno no tiene Instagram, díselo: sus anuncios solo van
      a salir en Facebook.
    - **Cada AD lleva un combo distinto de copy**: AD01 = AIDA#1 + título#1 +
      descripción#1, AD02 = PAS#1 + título#2 + descripción#2, y así — se
-     prueba copy Y creativo a la vez. Anotá en el ledger qué combo lleva
+     prueba copy Y creativo a la vez. Anota en el ledger qué combo lleva
      cada AD.
 5. **Releer la campaña completa** y mostrar: nombre, presupuesto en plata
    normal, conjunto (con los nombres de las exclusiones que Meta devolvió),
@@ -260,7 +261,7 @@ Con el MCP oficial de Meta Ads:
      `values.creative.new.object_story_spec.link_data.image_hash`. Si un
      anuncio no lo tiene, se corrige con `ads_update_entity` pasándole el
      creativo completo con el hash, antes de entregar.
-   - Después pedile al alumno que abra UN anuncio en el Administrador de
+   - Después pídele al alumno que abra UN anuncio en el Administrador de
      anuncios y confirme que ve la imagen. Recién ahí se da por cerrado.
 
 ## 5. TEST#2 — la segunda mitad del banco
@@ -276,14 +277,14 @@ presupuesto.
 Crearla igual que la primera, nombre "...| TEST#2", sin prender nada
 (borrador o pausada, según el modo que devuelva Meta).
 
-⚠️ Avisá textual: *"si activás las DOS campañas, tu gasto diario es el DOBLE
-del presupuesto ({2X} por día). Si tu plata alcanza para una sola, activá
-TEST#1 y guardá TEST#2 para la semana siguiente."*
+⚠️ Avisa textual: *"si activas las DOS campañas, tu gasto diario es el DOBLE
+del presupuesto ({2X} por día). Si tu plata alcanza para una sola, activa
+TEST#1 y guarda TEST#2 para la semana siguiente."*
 
 ## 6. La entrega y las reglas de después
 
-Actualizá el ledger (paso 3 ✅, IDs y nombres de campañas, presupuesto,
-fecha) y entregá el cierre. De las dos formas de prender, dejá SOLO la que
+Actualiza el ledger (paso 3 ✅, IDs y nombres de campañas, presupuesto,
+fecha) y entrega el cierre. De las dos formas de prender, deja SOLO la que
 corresponde al estado que devolvió Meta (regla 1):
 
 > **Tus dos campañas de {producto} están creadas, SIN PRENDER y
@@ -291,12 +292,12 @@ corresponde al estado que devolvió Meta (regla 1):
 > Administrador de anuncios →**
 > - **si aparecen como "Borrador": botón "Publicar" (o "Revisar y
 >   publicar");**
-> - **si aparecen pausadas: seleccioná la campaña → botón de encendido.**
+> - **si aparecen pausadas: selecciona la campaña → botón de encendido.**
 >
-> **Prendélas hoy mismo tranquilo: no gastan un peso hasta las 4:44. Así
+> **Préndelas hoy mismo tranquilo: no gastan un peso hasta las 4:44. Así
 > Meta arranca con el día completo por delante.**
 >
-> Las reglas de operación, grabátelas:
+> Las reglas de operación, grábatelas:
 > 1. **48 horas sin tocar nada.** Apagar un anuncio el primer día es apagarlo
 >    antes de que Meta decidiera si le apostaba.
 > 2. **Regla de matar:** ROAS = valor de los pedidos ÷ plata gastada en
@@ -305,16 +306,16 @@ corresponde al estado que devolvió Meta (regla 1):
 >    discusión y sin esperanza.
 > 3. ROAS arriba de 2 → se deja correr. Arriba de 4 → se escala.
 > 4. **El ROAS de Meta NO es tu plata.** Es valor de pedidos atribuidos. En
->    contra entrega solo cobrás lo que se ENTREGA: un ROAS de 2,4 en pantalla
->    con 60% de entrega es ~1,4 real, antes del producto y el flete. Cruzalo
+>    contra entrega solo cobras lo que se ENTREGA: un ROAS de 2,4 en pantalla
+>    con 60% de entrega es ~1,4 real, antes del producto y el flete. Crúzalo
 >    SIEMPRE con las entregas reales en Dropi/Oktopus.
-> 5. Tu CPA máximo es {cpa}: si el costo por compra lo pasa, volvé acá y
+> 5. Tu CPA máximo es {cpa}: si el costo por compra lo pasa, vuelve acá y
 >    revisamos juntos qué está fallando (creativo, precio o landing).
 > 6. **El arranque a las 4:44 a.m. no es capricho:** Meta reparte el
 >    presupuesto en la ventana del día. Una campaña que arranca a las 6 pm
 >    solo tiene 6 horas para gastar lo de 24 y nace desoptimizada. Por eso
->    todas quedan programadas de madrugada — y si algún día creás una a
->    mano, programala igual.
+>    todas quedan programadas de madrugada — y si algún día creas una a
+>    mano, prográmala igual.
 >
 > **Desde mañana, tu rutina diaria es `/reto-4-optimizacion`.** Ahí se
 > decide qué anuncio se apaga, cuándo se escala y cómo se cuida tu plata.

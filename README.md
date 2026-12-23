@@ -27,7 +27,7 @@ Esteban estuviera sentado al lado tuyo.
 | 1 | Cuenta de **Dropi** con el link de la comunidad | dropi.oktopus.lat |
 | 2 | Cuenta de **Oktopus** con tu tienda creada en TU país | oktopus.lat |
 | 3 | Dropi **conectado** a tu tienda de Oktopus | Oktopus → Configuración |
-| 4 | **MCP de Oktopus** conectado a Claude | No te estreses: `/reto-0-requisitos` te lo conecta — solo necesitas tu API key de Oktopus (Configuración → Plataforma de agentes → API keys). Guía completa: [oktopus.lat/docs/quickstart](https://oktopus.lat/docs/quickstart) |
+| 4 | **MCP de Oktopus** conectado a Claude | No te estreses: `/reto-0-requisitos` te lo conecta — solo necesitas tu API key de Oktopus (Configuración → Plataforma de agentes → API keys). La copias y Claude la conecta: nunca la pegues en el chat. Guía completa: [oktopus.lat/docs/quickstart](https://oktopus.lat/docs/quickstart) |
 | 5 | **Conector oficial de Meta Ads** conectado | claude.ai → Ajustes → Conectores → "Meta Ads" (con TU Facebook) |
 | 6 | En tu Facebook: página, Instagram conectado, Business Manager, **pixel creado** y **cuenta publicitaria con método de pago** | business.facebook.com |
 | 7 | (Opcional) **Pago anticipado** activado, para cobrar con tarjeta antes de enviar | Oktopus → Configuración → [Pago anticipado](https://www.oktopus.lat/app/configuracion?cat=pago-anticipado). No necesitas cuenta de Whop: `/reto-whop` te guía |

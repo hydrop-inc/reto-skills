@@ -1,6 +1,6 @@
 # Reglas de Meta que afectan a los estáticos
 
-Avisale al alumno UNA vez, sin insistir. Él decide qué arriesgar con su cuenta.
+Avísale al alumno UNA vez, sin insistir. Él decide qué arriesgar con su cuenta.
 
 **Sí se puede**
 - Tono educativo o en tercera persona: "por qué pasa…", "hombres con…".
@@ -10,7 +10,7 @@ Avisale al alumno UNA vez, sin insistir. Él decide qué arriesgar con su cuenta
 
 **Lo que más rechaza**
 - Decirle a quien mira que tiene una condición: "¿tienes hongos?", "¿sufres de…?" (atributos personales).
-- Fotos enfocadas en ingle o glúteos, y piel con irritación ("contenido impactante"). Si el alumno quiere probar la foto real, hacé también versiones dibujadas o sobre objetos para tener con qué reemplazarla.
+- Fotos enfocadas en ingle o glúteos, y piel con irritación ("contenido impactante"). Si el alumno quiere probar la foto real, haz también versiones dibujadas o sobre objetos para tener con qué reemplazarla.
 - Antes y después del cuerpo. Prometer curas o tiempos ("elimina X en 7 días"). Un cierre que promete "eliminar [una condición]" es de riesgo: si hay rechazos, se cambia en esos anuncios por una frase más suave.
 - Chats o pantallas falsas con la cara de WhatsApp, Instagram o Facebook. Usar chats genéricos.
 - Logos de otras marcas (Google, Apple) en las maquetas: buscador y notas genéricos.
@@ -23,4 +23,4 @@ Avisale al alumno UNA vez, sin insistir. Él decide qué arriesgar con su cuenta
 
 Además: si el producto está registrado como cosmético, prometer que cura o alivia una condición puede ser ilegal en el país del alumno aunque Meta lo apruebe.
 
-Fuente: Meta Transparency Center (adult products, personal attributes, sensational content, health). Las reglas cambian: ante la duda, leé la política vigente.
+Fuente: Meta Transparency Center (adult products, personal attributes, sensational content, health). Las reglas cambian: ante la duda, lee la política vigente.
